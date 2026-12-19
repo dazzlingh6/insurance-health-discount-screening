@@ -1,0 +1,9 @@
+body{font-family:"Malgun Gothic",sans-serif;font-size:10.5pt;line-height:1.55;max-width:none;margin:0 6mm;color:#1a1a1a}
+h1{font-size:17pt;border-bottom:2px solid #2b6cb0;padding-bottom:3px;margin-top:26px;page-break-before:always}
+header h1.title{page-break-before:avoid;border:none;font-size:20pt}
+h2{font-size:13.5pt;color:#2b6cb0;margin-top:18px}h3{font-size:12pt}h4{font-size:11pt}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin:8px 0;page-break-inside:auto}
+th,td{border:1px solid #bbb;padding:3px 5px;vertical-align:top}th{background:#edf2f7}
+img{max-width:92%;display:block;margin:8px auto}code{font-size:8.8pt;background:#f3f3f3}
+blockquote{border-left:3px solid #2b6cb0;margin-left:0;padding-left:10px;color:#333}
+@page{size:A4;margin:14mm 12mm}

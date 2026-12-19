@@ -1,0 +1,21 @@
+# 원자료·전처리 결과 (용량 초과, 공공데이터포털에서 받기: data/README.md)
+data/raw/
+data/processed/
+
+# 문헌·보험 약관 원문 (저작권) — 출처 목록만 공개
+docs/references/**/*.pdf
+docs/references/**/*.hwp
+docs/references/**/*.hwpx
+docs/references/**/*.png
+
+# 과제 제출용 파일
+final/[0-9]*_*
+final/*AI활용내역서.*
+.claude/
+
+# 실행 로그(로컬 경로 포함)·캐시
+**/run_log.txt
+*.log
+__pycache__/
+*.pyc
+*.zip
