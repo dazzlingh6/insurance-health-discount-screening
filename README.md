@@ -16,8 +16,7 @@
 python scripts/04_preprocess.py            # → data/processed/health_2009_2017.parquet, reports/preprocess_log.csv
 python scripts/05_eda.py                   # EDA → reports/eda/
 python scripts/06_eda_verify_duckdb.py     # DuckDB 독립 재계산 (90/90)
-python scripts/07_eda_trace_and_handcalc.py
-python scripts/08_check_handcalc.py        # 손계산 대조 (36/36)
+python scripts/07_eda_raw_trace.py         # 원자료 역추적
 python scripts/09_confirmatory.py          # H1~H4 확증 → reports/confirmatory/
 python scripts/10_verify_confirmatory_duckdb.py   # (6/6)
 python scripts/11_posthoc.py               # 사후(판정에 미사용) → reports/posthoc/
