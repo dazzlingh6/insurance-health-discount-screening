@@ -8,7 +8,7 @@
 - `pip install pandas pyarrow duckdb numpy scipy scikit-learn matplotlib`
 - 보고서 PDF 변환(선택): pandoc 3.x + Edge/Chrome 헤드리스 인쇄
 
-## 2. 원자료 준비 (용량 2.1GB라 레포에 넣지 않음)
+## 2. 원자료 준비
 공공데이터포털 「국민건강보험공단_건강검진정보」 연도별 CSV를 `data/raw/건강검진정보_<연도>.csv`로 둔다. 다운로드 주소·인코딩·연도별 주의사항은 `data/README.md`. **`data/raw/`는 수정하지 않는다.**
 
 ## 3. 실행 순서 (프로젝트 폴더에서)
